@@ -1,1 +1,1 @@
-# VK_HSE_-_2025_Ekaterina
+# VK_HSE_2025_Ekaterina
